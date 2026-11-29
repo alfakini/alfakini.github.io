@@ -1,0 +1,12 @@
+{
+	"version": 2,
+	"skills": {
+		"stop-slop": {
+			"source": "hardikpandya/stop-slop",
+			"commit": "8da1f030185bdfe8471220585162991eaeb970e9",
+			"sourceType": "github",
+			"skillPath": "SKILL.md",
+			"computedHash": "02a5b429945020ed8a5ed4024d57384258c2596f09ab42c3e7498a8a43ec1c36"
+		}
+	}
+}
