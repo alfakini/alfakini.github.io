@@ -15,6 +15,7 @@ export const translations: TranslationDictionary = {
 	},
 	footer: {
 		navigation: 'Secondary navigation',
+		social: 'Social links',
 		tags: 'Tags',
 	},
 	article: {

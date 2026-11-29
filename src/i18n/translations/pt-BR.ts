@@ -13,6 +13,7 @@ export const translations = {
 	},
 	footer: {
 		navigation: 'Navegação secundária',
+		social: 'Redes sociais',
 		tags: 'Tags',
 	},
 	article: {
