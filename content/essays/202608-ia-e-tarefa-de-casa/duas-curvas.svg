@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d">
+<title id="t">As duas curvas do crescimento na carreira</title>
+<desc id="d">Retorno ao longo do tempo. A curva logarítmica sobe rápido no início e se achata. A curva exponencial fica quase plana por muito tempo, cruza a logarítmica e termina bem acima dela.</desc>
+<style>
+.surface { fill: #fff; }
+.ring { stroke: #fff; }
+.ink { fill: #333; }
+.ink-2 { fill: #666; }
+.axis { stroke: #c2c2c2; }
+.s1 { stroke: #257de0; }
+.s1-fill { fill: #257de0; }
+.s2 { stroke: #f47230; }
+.s2-fill { fill: #f47230; }
+text { font-family: Outfit, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; }
+.label { font-size: 14px; font-weight: 500; }
+.line { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.axis { fill: none; stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; }
+.ring { stroke-width: 2; }
+@media (prefers-color-scheme: dark) {
+.surface { fill: #181818; }
+.ring { stroke: #181818; }
+.ink { fill: #eee; }
+.ink-2 { fill: #aaa; }
+.axis { stroke: #474747; }
+.s1 { stroke: #338ced; }
+.s1-fill { fill: #338ced; }
+.s2 { stroke: #e76624; }
+.s2-fill { fill: #e76624; }
+}
+</style>
+<rect class="surface" width="480" height="300"/>
+<path class="axis" d="M46,26 V250 H372"/>
+<path class="axis" d="M42,32 L46,26 L50,32 M366,246 L372,250 L366,254"/>
+<text class="ink-2" x="209" y="275" text-anchor="middle">Tempo</text>
+<text class="ink-2" transform="translate(24 138) rotate(-90)" text-anchor="middle">Retorno</text>
+<path class="line s1" d="M46.0,250.0 L49.3,242.7 L52.7,236.7 L56.0,231.7 L59.3,227.4 L62.7,223.6 L66.0,220.3 L69.3,217.2 L72.7,214.4 L76.0,211.8 L79.3,209.5 L82.7,207.3 L86.0,205.2 L89.3,203.3 L92.7,201.4 L96.0,199.7 L99.3,198.1 L102.7,196.5 L106.0,195.0 L109.3,193.6 L112.7,192.3 L116.0,191.0 L119.3,189.7 L122.7,188.5 L126.0,187.4 L129.3,186.3 L132.7,185.2 L136.0,184.1 L139.3,183.1 L142.7,182.2 L146.0,181.2 L149.3,180.3 L152.7,179.4 L156.0,178.5 L159.3,177.7 L162.7,176.8 L166.0,176.0 L169.3,175.3 L172.7,174.5 L176.0,173.7 L179.3,173.0 L182.7,172.3 L186.0,171.6 L189.3,170.9 L192.7,170.3 L196.0,169.6 L199.3,169.0 L202.7,168.3 L206.0,167.7 L209.3,167.1 L212.7,166.5 L216.0,165.9 L219.3,165.4 L222.7,164.8 L226.0,164.3 L229.3,163.7 L232.7,163.2 L236.0,162.7 L239.3,162.1 L242.7,161.6 L246.0,161.1 L249.3,160.6 L252.7,160.2 L256.0,159.7 L259.3,159.2 L262.7,158.8 L266.0,158.3 L269.3,157.8 L272.7,157.4 L276.0,157.0 L279.3,156.5 L282.7,156.1 L286.0,155.7 L289.3,155.3 L292.7,154.9 L296.0,154.5 L299.3,154.1 L302.7,153.7 L306.0,153.3 L309.3,152.9 L312.7,152.5 L316.0,152.1 L319.3,151.8 L322.7,151.4 L326.0,151.0 L329.3,150.7 L332.7,150.3 L336.0,150.0 L339.3,149.6 L342.7,149.3 L346.0,149.0 L349.3,148.6 L352.7,148.3 L356.0,148.0 L359.3,147.6 L362.7,147.3 L366.0,147.0"/>
+<path class="line s2" d="M46.0,250.0 L49.3,249.8 L52.7,249.5 L56.0,249.3 L59.3,249.0 L62.7,248.7 L66.0,248.4 L69.3,248.1 L72.7,247.8 L76.0,247.5 L79.3,247.2 L82.7,246.8 L86.0,246.5 L89.3,246.1 L92.7,245.7 L96.0,245.3 L99.3,244.9 L102.7,244.5 L106.0,244.1 L109.3,243.6 L112.7,243.1 L116.0,242.6 L119.3,242.1 L122.7,241.6 L126.0,241.0 L129.3,240.5 L132.7,239.9 L136.0,239.2 L139.3,238.6 L142.7,238.0 L146.0,237.3 L149.3,236.6 L152.7,235.8 L156.0,235.1 L159.3,234.3 L162.7,233.4 L166.0,232.6 L169.3,231.7 L172.7,230.8 L176.0,229.8 L179.3,228.8 L182.7,227.8 L186.0,226.8 L189.3,225.7 L192.7,224.5 L196.0,223.3 L199.3,222.1 L202.7,220.8 L206.0,219.5 L209.3,218.1 L212.7,216.7 L216.0,215.2 L219.3,213.7 L222.7,212.1 L226.0,210.5 L229.3,208.8 L232.7,207.0 L236.0,205.2 L239.3,203.3 L242.7,201.3 L246.0,199.2 L249.3,197.1 L252.7,194.9 L256.0,192.6 L259.3,190.3 L262.7,187.8 L266.0,185.3 L269.3,182.6 L272.7,179.9 L276.0,177.0 L279.3,174.1 L282.7,171.0 L286.0,167.9 L289.3,164.6 L292.7,161.2 L296.0,157.6 L299.3,154.0 L302.7,150.2 L306.0,146.2 L309.3,142.1 L312.7,137.9 L316.0,133.5 L319.3,128.9 L322.7,124.2 L326.0,119.3 L329.3,114.2 L332.7,108.9 L336.0,103.4 L339.3,97.7 L342.7,91.8 L346.0,85.7 L349.3,79.4 L352.7,72.8 L356.0,66.0 L359.3,58.9 L362.7,51.6 L366.0,44.0"/>
+<circle class="s1-fill ring" cx="366" cy="147.0" r="4"/>
+<circle class="s2-fill ring" cx="366" cy="44.0" r="4"/>
+<text class="ink label" x="376" y="152.0">Logarítmica</text>
+<text class="ink label" x="376" y="49.0">Exponencial</text>
+<text class="ink-2" x="128" y="222" text-anchor="middle">trecho plano</text>
+<path class="line s2" d="M62,60 H80"/>
+<text class="ink-2" x="88" y="64.5">Exponencial: começa devagar e acelera</text>
+<path class="line s1" d="M62,82 H80"/>
+<text class="ink-2" x="88" y="86.5">Logarítmica: sobe rápido e estaciona</text>
+</svg>
