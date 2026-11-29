@@ -4,8 +4,10 @@ import { defaultLocale, localeCode, type Locale } from '../i18n';
 interface Props {
 	date: Date;
 	lang?: Locale;
+	short?: boolean;
 }
-const { date, lang = defaultLocale } = Astro.props;
+const { date, lang = defaultLocale, short = false } = Astro.props;
+const month = short ? 'short' : 'long';
 ---
 
-<time datetime={date.toISOString()}>{date.toLocaleDateString(localeCode(lang), { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</time>
+<time datetime={date.toISOString()}>{date.toLocaleDateString(localeCode(lang), { year: 'numeric', month, day: 'numeric', timeZone: 'UTC' })}</time>

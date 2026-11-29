@@ -6,12 +6,13 @@ import FormattedDate from './FormattedDate.astro';
 interface Props {
 	essay: Essay;
 	updatedLabel?: string;
+	short?: boolean;
 }
-const { essay, updatedLabel } = Astro.props;
+const { essay, updatedLabel, short = false } = Astro.props;
 const lang = currentLocale(Astro.currentLocale);
 ---
 
 <div class="essay-meta sans">
-	<FormattedDate date={essay.data.published_at} lang={lang} />
+	<FormattedDate date={essay.data.published_at} lang={lang} {short} />
 	{essay.data.updated_at && updatedLabel && <><span aria-hidden="true">·</span> {updatedLabel} <FormattedDate date={essay.data.updated_at} lang={lang} /></>}
 </div>

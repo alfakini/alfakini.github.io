@@ -15,7 +15,7 @@ const lang = currentLocale(Astro.currentLocale);
 	{essays.map((essay) => {
 		return (
 			<li>
-				<EssayMeta {essay} />
+				<EssayMeta {essay} short />
 				<h2 class="entry-title"><a href={routeUrl(lang, 'essays', essay.data.slug)}>{essay.data.title}</a></h2>
 				<p class="entry-summary">{essay.data.description}</p>
 			</li>

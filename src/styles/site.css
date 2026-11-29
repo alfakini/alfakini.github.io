@@ -437,7 +437,7 @@ iframe {
 
 .essay-list > li {
 	display: grid;
-	grid-template-columns: minmax(8.5rem, max-content) minmax(0, 1fr);
+	grid-template-columns: 8.5rem minmax(0, 1fr);
 	column-gap: 1.5rem;
 	padding: 1.5rem 0;
 	border-bottom: 1px solid var(--color-border);
