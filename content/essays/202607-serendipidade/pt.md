@@ -1,7 +1,7 @@
 ---
 title: 'Serendipidade'
 description: 'Um texto para calouros sobre eventos afortunados não planejados e sobre como a exposição deliberada a pessoas, projetos e comunidades aumenta a chance de eles acontecerem.'
-published_at: '2026-07-22'
+published_at: '2026-11-29'
 tags: ['carreira', 'universidade']
 status: published
 locale: pt-BR
