@@ -5,7 +5,7 @@ tags:
   - multi-touch
 institutions:
   - CCG Portugal
-start_at: '2008'
+start_at: '2009'
 end_at: '2009'
 description: 'A multi-touch application to explore the circulatory system in an immersive installation at the Guimaraes Science Center, Portugal.'
 category: software
@@ -19,7 +19,7 @@ links:
     href: https://web.archive.org/web/20221003083629/https://ccg.pt/my-product/tunel-interativo-ccvg/
 ---
 
-In 2008, I worked at the [Center for Computer Graphics](https://ccg.pt/) in Guimarães, Portugal, developing applications for multi-touch interfaces. For the interactive tunnel at the Guimarães Science Center, I developed an application that allowed visitors to explore the circulatory system through multi-touch interactions on the projection surface.
+In 2009, I worked at the [Center for Computer Graphics](https://ccg.pt/) in Guimarães, Portugal, developing applications for multi-touch interfaces. For the interactive tunnel at the Guimarães Science Center, I developed an application that allowed visitors to explore the circulatory system through multi-touch interactions on the projection surface.
 
 ![Blood cell visualization in the interactive tunnel application](./tunel-multitoque-celulas-sanguineas.webp)
 

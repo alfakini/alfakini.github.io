@@ -5,7 +5,7 @@ tags:
   - multi-touch
 institutions:
   - CCG Portugal
-start_at: '2008'
+start_at: '2009'
 end_at: '2009'
 description: 'Aplicação multitoque para explorar o sistema circulatório em uma instalação imersiva do Centro de Ciência Viva de Guimarães, Portugal.'
 category: software
@@ -19,7 +19,7 @@ links:
     href: https://web.archive.org/web/20221003083629/https://ccg.pt/my-product/tunel-interativo-ccvg/
 ---
 
-Em 2008, trabalhei no [Centro de Computação Gráfica](https://ccg.pt/) de Guimarães, Portugal, desenvolvendo aplicações para interfaces multitoque. Para o túnel interativo do Centro de Ciência Viva de Guimarães, desenvolvi uma aplicação que permitia aos visitantes explorar o sistema circulatório por meio de interações multitoque na superfície de projeção.
+Em 2009, trabalhei no [Centro de Computação Gráfica](https://ccg.pt/) de Guimarães, Portugal, desenvolvendo aplicações para interfaces multitoque. Para o túnel interativo do Centro de Ciência Viva de Guimarães, desenvolvi uma aplicação que permitia aos visitantes explorar o sistema circulatório por meio de interações multitoque na superfície de projeção.
 
 ![Visualização de células sanguíneas na aplicação do túnel interativo](./tunel-multitoque-celulas-sanguineas.webp)
 

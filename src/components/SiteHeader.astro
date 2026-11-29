@@ -7,6 +7,35 @@ const lang = currentLocale(Astro.currentLocale);
 const pathname = Astro.url.pathname;
 const titleCharacters = Array.from(SITE_TITLE);
 const t = useT(lang);
+
+// Icon paths from Feather Icons (MIT), https://feathericons.com
+const socialLinks = [
+	{
+		label: 'LinkedIn',
+		href: 'https://www.linkedin.com/in/alanfachini/',
+		paths: [
+			'M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z',
+			'M2 9h4v12H2z',
+			'M4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z',
+		],
+	},
+	{
+		label: 'GitHub',
+		href: 'https://github.com/alfakini',
+		paths: [
+			'M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22',
+		],
+	},
+	{
+		label: 'Instagram',
+		href: 'https://www.instagram.com/alfachini/',
+		paths: [
+			'M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z',
+			'M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z',
+			'M17.5 6.5h.01',
+		],
+	},
+];
 ---
 
 <a class="skip-link" href="#conteudo">{t('header.skipToContent')}</a>
@@ -23,6 +52,25 @@ const t = useT(lang);
 					<li><a href={routeUrl(lang, 'home')} aria-current={pathname === routeUrl(lang, 'home') ? 'page' : undefined}>{t('header.essays')}</a></li>
 					<li><a href={routeUrl(lang, 'projects')} aria-current={pathname === routeUrl(lang, 'projects') ? 'page' : undefined}>{t('header.projects')}</a></li>
 						<li><a href="https://zionrobotics.tech/" rel="noopener">Zion Robotics</a></li>
+						<li>
+							<span class="social-links" role="group" aria-label={t('header.social')}>
+								{socialLinks.map((link) => (
+									<a href={link.href} rel="me noopener" aria-label={link.label} title={link.label}>
+										<svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="2"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											aria-hidden="true"
+										>
+											{link.paths.map((d) => <path d={d} />)}
+										</svg>
+									</a>
+								))}
+							</span>
+						</li>
 				</ul>
 			</nav>
 			<span class="nav-separator" aria-hidden="true">|</span>

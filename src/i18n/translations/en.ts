@@ -11,11 +11,11 @@ export const translations: TranslationDictionary = {
 		theme: 'Dark theme',
 		essays: 'Essays',
 		projects: 'Projects',
+		social: 'Social links',
 		skipToContent: 'Skip to content',
 	},
 	footer: {
 		navigation: 'Secondary navigation',
-		social: 'Social links',
 		tags: 'Tags',
 	},
 	article: {

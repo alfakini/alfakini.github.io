@@ -390,12 +390,28 @@ iframe {
 	gap: 0.75rem;
 }
 
-.site-footer .social-links {
+.site-header li {
+	display: flex;
 	align-items: center;
-	gap: 1rem;
 }
 
-.site-footer .social-links svg {
+.site-header .social-links {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.site-header .social-links a {
+	display: inline-flex;
+	color: var(--color-text-muted);
+}
+
+.site-header .social-links a:hover,
+.site-header .social-links a:focus-visible {
+	color: var(--color-text);
+}
+
+.site-header .social-links svg {
 	display: block;
 	width: 1.25rem;
 	height: 1.25rem;
@@ -1456,6 +1472,10 @@ a.badge:focus-visible {
 
 	.site-header li + li::before {
 		margin-inline: 0.5rem;
+	}
+
+	.site-header .social-links {
+		gap: 0.5rem;
 	}
 
 	.language-switch {

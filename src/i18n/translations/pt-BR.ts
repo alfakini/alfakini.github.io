@@ -9,11 +9,11 @@ export const translations = {
 		theme: 'Tema escuro',
 		essays: 'Ensaios',
 		projects: 'Projetos',
+		social: 'Redes sociais',
 		skipToContent: 'Pular para o conteúdo',
 	},
 	footer: {
 		navigation: 'Navegação secundária',
-		social: 'Redes sociais',
 		tags: 'Tags',
 	},
 	article: {
